@@ -1,0 +1,15 @@
+﻿name: Dismiss Approvals
+on:
+  pull_request:
+    types: [synchronize]
+permissions:
+  pull-requests: write
+jobs:
+  dismiss_approvals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dismiss Approvals
+        uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@7afbb2fc86b7d22df3372009919f467086cce73d
+        with:
+          action-type: dismiss_approvals
+          token: ${{ secrets.GITHUB_TOKEN }}
