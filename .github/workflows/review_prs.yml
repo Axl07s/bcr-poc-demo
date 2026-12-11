@@ -13,5 +13,5 @@ jobs:
       - name: Run BCR PR Reviewer
         uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@7afbb2fc86b7d22df3372009919f467086cce73d
         with:
-          action-type: review_pr
+          action-type: review_prs
           token: ${{ secrets.GITHUB_TOKEN }}
