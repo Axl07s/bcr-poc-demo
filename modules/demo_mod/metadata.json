@@ -1,0 +1,10 @@
+﻿{
+  "homepage": "https://example.com",
+  "maintainers": [
+    {
+      "name": "Axel",
+      "github": "Axl07s"
+    }
+  ],
+  "versions": ["1.0.0"]
+}

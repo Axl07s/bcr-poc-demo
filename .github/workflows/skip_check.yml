@@ -1,0 +1,17 @@
+﻿name: Skip Check
+on:
+  issue_comment:
+    types: [created, edited]
+permissions:
+  issues: write
+  pull-requests: write
+jobs:
+  skip_check:
+    if: github.event.issue.pull_request && contains(github.event.comment.body, '@bazel-io skip_check')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run Skip Check
+        uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@7afbb2fc86b7d22df3372009919f467086cce73d
+        with:
+          action-type: skip_check
+          token: ${{ secrets.BCR_PR_REVIEW_HELPER_TOKEN }}
