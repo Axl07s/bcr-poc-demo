@@ -1,2 +1,4 @@
 ﻿bcr_test_module:
   module_path: "."
+
+# harmless module edit
